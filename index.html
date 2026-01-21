@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Карточки по ТГП (1 семестр)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h1 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+      overflow: hidden;
+    }
+    .card-header {
+      background: #3498db;
+      color: white;
+      padding: 12px 16px;
+      font-weight: bold;
+      cursor: pointer;
+      user-select: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .card-body {
+      padding: 0;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease, padding 0.3s ease;
+    }
+    .card-body.open {
+      padding: 16px;
+      max-height: 500px;
+    }
+    .answer {
+      color: #34495e;
+      line-height: 1.5;
+    }
+    .toggle-icon::after {
+      content: "▼";
+    }
+    .card-header:hover {
+      background: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <h1>Карточки по ТГП (1 семестр)</h1>
+
+  <!-- Вопросы 1–80 -->
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Основные концепции понимания права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Нормативистская: право — система норм, установленных государством.<br>
+        Естественно-правовая: право — совокупность врождённых, неотъемлемых прав человека.<br>
+        Социологическая: право — реальное поведение, признаваемое обществом.<br>
+        Интегративная: сочетает норму, ценности и социальную практику.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и признаки права. Право в объективном и субъективном смысле. Позитивное и естественное право.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Право — система общеобязательных, формально определённых норм, обеспеченных государством.<br>
+        Признаки: нормативность, общеобязательность, формальная определённость, связь с государством, системность.<br>
+        Объективное право — система норм; субъективное — мера возможного поведения лица.<br>
+        Позитивное — закреплённое в источниках; естественное — вытекает из природы человека.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Сущность права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Сущность права — выражение воли господствующих слоёв общества, регулируемое государством, направленное на упорядочение общественных отношений и защиту интересов личности и общества.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Социальная ценность права. Функции права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Ценность: обеспечивает стабильность, справедливость, свободу, порядок.<br>
+        Функции: регулятивная (организация поведения), охранительная (защита от нарушений), воспитательная, информационная, ценностно-ориентационная.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и виды принципов права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Принципы права — основополагающие начала правовой системы.<br>
+        Виды: общие (справедливость, равенство), межотраслевые (законность), отраслевые (презумпция невиновности в уголовном праве).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие регулирования общественных отношений.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Регулирование — целенаправленное воздействие права на общественные отношения с целью их упорядочения, стабилизации и развития.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие социальных и технических норм. Социально-технические (технико-юридические) нормы.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Социальные нормы — правила поведения в обществе (право, мораль, обычай).<br>
+        Технические нормы — правила взаимодействия с природой/техникой.<br>
+        Социально-технические — технические нормы, закреплённые в праве (например, строительные нормы).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Классификация социальных норм.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        По источнику: правовые, моральные, религиозные, корпоративные, обычаи, этикет.<br>
+        По способу обеспечения: принудительные (право), убеждение (мораль), традиция (обычаи).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Соотношение норм права с другими социальными нормами.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Право отличается формальной определённостью, общеобязательностью и государственным принуждением.<br>
+        Мораль, обычаи — неформальны, обеспечиваются общественным мнением.<br>
+        Право может заимствовать нормы из морали или обычаев (например, добросовестность).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Соотношение понятий «форма права» и «источник права».</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Источник права — внешнее выражение воли государства (НПА, обычай, прецедент).<br>
+        Форма права — способ закрепления и выражения правовых норм (в широком смысле синоним источника).<br>
+        В узком смысле форма — это юридическая техника изложения.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Правовой обычай как источник права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правовой обычай — исторически сложившееся правило поведения, признанное государством обязательным.<br>
+        Характерен для традиционных и религиозных правовых систем.<br>
+        В России имеет вспомогательное значение (например, в торговом праве).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и виды правового прецедента.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Прецедент — судебное или административное решение, ставшее образцом для последующих аналогичных дел.<br>
+        Виды: судебный (судебный прецедент), административный (решение органа власти).<br>
+        Основной источник в англо-саксонской системе.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Нормативный договор как источник права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Договор, содержащий общие правила, обязательные для неопределённого круга лиц (например, международные договоры, федеративные договоры).<br>
+        Не путать с гражданско-правовым договором (регулирует конкретные отношения).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Религиозные тексты как источник права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        В религиозных правовых системах (шариат, каноническое право) священные книги — основной источник.<br>
+        В светских государствах могут влиять на мораль, но не являются прямым источником права.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Юридическая доктрина как источник права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Совокупность взглядов учёных-юристов на право.<br>
+        В романо-германской системе — вспомогательный источник (толкование, аргументация).<br>
+        В англо-саксонской — может влиять на судебные решения.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Принципы права как источник права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Принципы не являются самостоятельным источником, но используются при пробелах в праве (аналогия права).<br>
+        Суды применяют принципы для обоснования решений.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие, признаки и классификация нормативных правовых актов.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        НПА — официальный документ, содержащий правовые нормы.<br>
+        Признаки: исходит от компетентного органа, общеобязательный, формально определённый.<br>
+        Классификация: по юридической силе (Конституция → законы → подзаконные акты), по сфере действия.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и признаки правовой нормы.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правовая норма — общеобязательное, формально определённое правило поведения, установленное или санкционированное государством.<br>
+        Признаки: общеобязательность, формальная определённость, связь с государством, многократность применения, системность.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Гипотеза правовой нормы: понятие и классификация.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Гипотеза — условие, при котором норма применяется.<br>
+        Классификация: простая (одно условие), сложная (несколько условий), альтернативная (любое из условий).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Диспозиция нормы права: понятие и классификация.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Диспозиция — само правило поведения.<br>
+        Виды: обязывающая, запрещающая, управомочивающая.<br>
+        По конструкции: абсолютно-определённая, относительно-определённая, бланкетная, ссылочная.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Санкция нормы права: понятие и классификация.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Санкция — меры ответственности за нарушение нормы.<br>
+        Виды: абсолютно-определённые, относительно-определённые, альтернативные, смешанные.<br>
+        По характеру: карательные, восстановительные, стимулирующие.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Классификация норм права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        По функции: регулятивные, охранительные.<br>
+        По методу: императивные, диспозитивные, поощрительные.<br>
+        По содержанию: материальные, процессуальные.<br>
+        По степени определённости: абсолютно-определённые, относительно-определённые и др.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Способы изложения норм права в статьях нормативных правовых актов.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Прямой: вся норма в одной статье.<br>
+        Бланкетный: отсылка к другому акту.<br>
+        Ссылочный: отсылка к другой статье того же акта.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Предмет и метод правового регулирования как основания построения системы права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Предмет — конкретные общественные отношения (труд, семья, собственность).<br>
+        Метод — способы регулирования (императивный, диспозитивный).<br>
+        Отрасль права = предмет + метод.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и элементы системы права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Система права — внутреннее строение права, деление на элементы.<br>
+        Элементы: норма → институт → отрасль → подсистема (публичное/частное право).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Система права и система законодательства.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Система права — объективное деление на отрасли по предмету и методу.<br>
+        Система законодательства — внешнее оформление в виде НПА (может не совпадать с системой права).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и принципы правотворчества.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правотворчество — деятельность по созданию, изменению, отмене НПА.<br>
+        Принципы: демократизм, законность, научность, профессионализм, гласность, системность.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и стадии правотворческого процесса.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Стадии: законодательная инициатива → подготовка проекта → обсуждение → принятие → подписание → опубликование.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Действие нормативных правовых актов во времени, в пространстве и по кругу лиц.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Во времени: с момента вступления в силу до отмены.<br>
+        В пространстве: территория государства (и за её пределами, если предусмотрено).<br>
+        По кругу лиц: граждане, иностранцы, лица без гражданства (если иное не установлено).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Систематизация нормативных правовых актов: учет, инкорпорация, консолидация, кодификация.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Учет — регистрация актов.<br>
+        Инкорпорация — сбор актов без изменения текста (сборники).<br>
+        Консолидация — объединение актов в один без изменения смысла.<br>
+        Кодификация — создание нового, системного акта (кодекс).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и элементы юридической техники.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Юридическая техника — совокупность правил и приёмов юридической деятельности.<br>
+        Элементы: термины, конструкции, стиль, структура, система обозначений.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Виды юридической техники: правотворческая, правореализационная (правоприменительная), интерпретационная.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правотворческая — при составлении НПА.<br>
+        Правоприменительная — при реализации права (оформление решений).<br>
+        Интерпретационная — при толковании норм.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Юридические документы.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Документы, имеющие юридическое значение: НПА, договоры, судебные акты, жалобы, заявления.<br>
+        Обязательны реквизиты, форма, подпись.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и признаки правоотношений.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правоотношение — урегулированное нормой общественное отношение, участники которого имеют субъективные права и обязанности.<br>
+        Признаки: основано на норме, волевое, индивидуализированное, обеспечено государством.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Классификация правовых отношений.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        По отрасли: гражданские, трудовые, административные и др.<br>
+        По функции: регулятивные, охранительные.<br>
+        По количеству субъектов: двусторонние, многосторонние.<br>
+        По характеру обязанностей: активные, пассивные.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и виды субъектов правоотношений. Правосубъектность. Дееспособность. Правоспособность. Деликтоспособность. Правовой статус.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Субъекты: физические и юридические лица, государство.<br>
+        Правоспособность — способность иметь права/обязанности (с рождения).<br>
+        Дееспособность — способность своими действиями реализовать права (с 18 лет, частично раньше).<br>
+        Деликтоспособность — способность нести ответственность за вред.<br>
+        Правосубъектность = правоспособность + дееспособность.<br>
+        Правовой статус — совокупность прав, обязанностей, гарантий личности.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие объекта правоотношения. Виды объектов.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Объект — то, по поводу чего возникает правоотношение.<br>
+        Виды: материальные блага (вещи), нематериальные блага (честь, здоровье), действия (работа, услуги), результаты интеллектуальной деятельности.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Содержание правоотношения.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Содержание — субъективные права и юридические обязанности сторон.<br>
+        Право — возможность требовать, действовать, воздержаться.<br>
+        Обязанность — необходимость определённого поведения.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и классификация юридических фактов. Юридический (фактический) состав.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Юридические факты — события/действия, влекущие правовые последствия.<br>
+        Классификация: события (независимы от воли) и действия (зависят от воли); правомерные и неправомерные.<br>
+        Фактический состав — совокупность фактов, необходимых для возникновения одного юридического последствия.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие реализации права. Злоупотребление правом.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Реализация права — претворение норм в жизнь через поведение субъектов.<br>
+        Формы: соблюдение, исполнение, использование, применение.<br>
+        Злоупотребление — использование права вопреки его назначению (запрещено ст. 10 ГК РФ).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Соблюдение права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Форма реализации: воздержание от противоправных действий (не нарушать запреты).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Исполнение права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Активное выполнение обязанностей (платить налоги, служить в армии).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Использование права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Активное осуществление предоставленных возможностей (подать в суд, заключить договор).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Применение права: понятие, признаки, принципы, виды.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Применение — деятельность компетентных органов по индивидуализации нормы.<br>
+        Признаки: властный характер, индивидуальный акт, от имени государства.<br>
+        Принципы: законность, обоснованность, справедливость.<br>
+        Виды: оперативно-исполнительная, правоохранительная, разрешительная.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Стадии правоприменительного процесса.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Установление фактических обстоятельств.<br>
+        Выбор и анализ нормы.<br>
+        Юридическая квалификация.<br>
+        Принятие и оформление решения.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Акты применения права: признаки, структура, виды.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Признаки: индивидуальный, властный, юридически значимый.<br>
+        Структура: вводная, описательная, мотивировочная, резолютивная части.<br>
+        Виды: судебные, административные, нотариальные и др.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие, причины и виды пробелов в праве; их восполнение и преодоление.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Пробел — отсутствие нормы по регулируемому вопросу.<br>
+        Причины: устаревание, непредвиденные ситуации.<br>
+        Виды: явные, скрытые.<br>
+        Способы устранения: аналогия закона, аналогия права.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие, причины и виды коллизий правовых норм; способы разрешения юридических коллизий.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Коллизия — противоречие между нормами.<br>
+        Причины: неточность формулировок, множественность источников.<br>
+        Способы разрешения: lex superior (высшая сила), lex specialis (специальная норма), lex posterior (последняя по времени).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие толкование права. Соотношение уяснения и разъяснения в структуре толкования права. Подходы к толкованию права: статический и динамический.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Толкование — установление точного смысла нормы.<br>
+        Уяснение — внутренний процесс понимания (без внешнего выражения).<br>
+        Разъяснение — внешнее выражение смысла (в актах, комментариях).<br>
+        Статический подход — буквальный смысл; динамический — с учётом изменений в обществе.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Способы, методы и правила толкования права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Способы: грамматический, логический, системный, историко-политический.<br>
+        Методы: буквальный, ограничительный, расширительный.<br>
+        Правила: не допускать противоречий, учитывать преамбулу, цели закона.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Виды толкования права: по способу, по объему, по субъекту.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        По способу: аутентическое (официальное), доктринальное, обыденное.<br>
+        По объёму: буквальное, ограничительное, расширительное.<br>
+        По субъекту: судебное, административное, научное.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Акты толкования права (интерпретационные акты): понятие, особенности, виды.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Интерпретационные акты — официальные разъяснения норм (Пленум ВС РФ, Конституционный Суд).<br>
+        Особенности: не создают новых норм, но обязательны для применения.<br>
+        Виды: разъяснения, постановления, определения.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и виды правового регулирования.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правовое регулирование — воздействие права на общественные отношения.<br>
+        Виды: общее (через нормы), индивидуальное (через акты применения).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие, средства, способы, методы, типы правового регулирования.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Средства: нормы, правоотношения, акты применения.<br>
+        Способы: разрешение, предписание, запрет.<br>
+        Методы: императивный (властный), диспозитивный (согласительный).<br>
+        Типы: общедозволительный (всё разрешено, кроме запрещённого), разрешительный (всё запрещено, кроме разрешённого).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Структура механизма правового регулирования.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Элементы: правовые нормы, правоотношения, акты реализации, правосознание, правоприменение, юридическая ответственность.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Правовые стимулы и ограничения в механизме правового регулирования.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Стимулы: поощрения, льготы, премии.<br>
+        Ограничения: запреты, обязанности, санкции.<br>
+        Обеспечивают баланс интересов и порядок.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие, признаки и виды правомерного поведения.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правомерное поведение — соответствует требованиям права.<br>
+        Признаки: социально полезно, соответствует норме, осознанно.<br>
+        Виды: необходимое (соблюдение), желательное (использование), поощряемое.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и признаки правонарушения.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правонарушение — противоправное, виновное, общественно опасное деяние, влекущее юридическую ответственность.<br>
+        Признаки: противоправность, виновность, деяние, вред, наказуемость.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Виды правонарушений.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        По степени тяжести: преступления (уголовные), проступки (административные, дисциплинарные, гражданско-правовые).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Состав правонарушения: объект, объективная сторона, субъект, субъективная сторона.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Объект — общественные отношения, которым причинён вред.<br>
+        Объективная сторона — деяние, вред, причинная связь.<br>
+        Субъект — дееспособное лицо.<br>
+        Субъективная сторона — вина (умысел или неосторожность).
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и признаки юридической ответственности. Цели, функции, принципы юридической ответственности.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Юридическая ответственность — применение мер государственного принуждения к нарушителю.<br>
+        Признаки: основана на законе, носит публичный характер, санкционируется государством.<br>
+        Цели: кара, предупреждение, восстановление.<br>
+        Принципы: законность, справедливость, неотвратимость, индивидуализация.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Виды юридической ответственности.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Уголовная, административная, гражданско-правовая, дисциплинарная, материальная.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Обстоятельства, исключающие юридическую ответственность.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Необходимая оборона, крайняя необходимость, физическое/психическое принуждение, исполнение приказа, малозначительность деяния.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие, признаки, функции правосознания.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правосознание — совокупность взглядов на право.<br>
+        Признаки: идеологический характер, социальная обусловленность.<br>
+        Функции: оценочная, регулятивная, прогностическая, познавательная.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Структура правосознания: правовая психология и правовая идеология.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правовая психология — эмоциональное, стихийное отношение к праву.<br>
+        Правовая идеология — систематизированные, теоретические взгляды на право.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Виды правового сознания: по субъекту, по уровню, по направленности.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        По субъекту: индивидуальное, групповое, общественное.<br>
+        По уровню: обыденное, профессиональное, научное.<br>
+        По направленности: позитивное, негативное (нигилизм), конформистское.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и виды деформации правового сознания: правовой идеализм (фетишизм), правовой дилетантизм, правовой инфантилизм, правовой нигилизм, перерождение правового сознания.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Идеализм — вера в абсолютную силу права.<br>
+        Дилетантизм — поверхностное знание права.<br>
+        Инфантилизм — пассивность, ожидание защиты от государства.<br>
+        Нигилизм — отрицание ценности права.<br>
+        Перерождение — замена права личными/групповыми интересами.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и виды правовой культуры.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правовая культура — уровень развития правосознания, правотворчества, правоприменения.<br>
+        Виды: общая, профессиональная, индивидуальная, общественная.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и структура правового воспитания.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правовое воспитание — формирование уважения к праву через обучение и практику.<br>
+        Структура: образование, СМИ, семья, правоприменительная практика.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие, принципы и гарантии законности.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Законность — требование точного соблюдения всех норм права всеми субъектами.<br>
+        Принципы: верховенство закона, равенство перед законом, недопустимость противоречий.<br>
+        Гарантии: правовые, организационные, политические, идеологические.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие, признаки и виды правопорядка. Правопорядок и общественный порядок. Соотношение законности и правопорядка.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правопорядок — устойчивая система общественных отношений, основанная на праве.<br>
+        Признаки: легитимность, стабильность, предсказуемость.<br>
+        Общественный порядок шире (включает мораль, традиции).<br>
+        Законность — условие, правопорядок — результат.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и виды дисциплины.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Дисциплина — поведение, соответствующее правилам.<br>
+        Виды: трудовая, воинская, технологическая, общегражданская.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие и структура правовой системы.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правовая система — совокупность права, правоотношений, правосознания, правовых учреждений.<br>
+        Структура: нормы, институты, отрасли, правосознание, правоприменение.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Основания классификации правовых систем.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Историческое происхождение, источник права, структура, роль суда, правовая культура.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Понятие правовой семьи.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Правовая семья — группа национальных систем, схожих по происхождению, структуре и источникам.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Романо-германская правовая семья.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Основной источник — нормативный акт (кодексы).<br>
+        Суд не создаёт право.<br>
+        Распространена в Европе, Латинской Америке, РФ.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Англо-саксонская правовая семья.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Основной источник — судебный прецедент.<br>
+        Суд создаёт право.<br>
+        Распространена в Великобритании, США, Канаде.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Семья религиозного права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Основа — священные тексты (Коран, Библия).<br>
+        Пример: мусульманское (шариат), индуистское, каноническое право.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Семья традиционного права.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Основа — обычаи, традиции.<br>
+        Преобладает в странах Африки, Азии, Океании.<br>
+        Слабая роль государства.
+      </div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-header" onclick="toggleCard(this)">
+      <span>Правовые семьи в условиях глобализации.</span>
+      <span class="toggle-icon"></span>
+    </div>
+    <div class="card-body">
+      <div class="answer">
+        Происходит сближение правовых систем (унификация, гармонизация).<br>
+        Растёт роль международного права.<br>
+        Но сохраняются национальные особенности.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleCard(header) {
+      const body = header.nextElementSibling;
+      body.classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
+
